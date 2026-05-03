@@ -1,0 +1,11 @@
+__pycache__/
+.vscode/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.venv/
+old/
+data/
+terminal.txt
+*.csv
